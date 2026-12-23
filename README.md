@@ -1,12 +1,14 @@
 ## Hi there 👋
 
-- 🌱 Estou cursando o **5º termo de Análise e Desenvolvimento de Sistemas** na **Toledo Prudente**.
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** pela **Toledo Prudente**.
+
+- 🌱 Cursando o **2º termo de Sistemas de Informação** na **UNOESTE/FIPP**.
   
 - ⚡ Meus hobbies são praticar esportes e culinária.
 
 ## 🚀 O que estou aprendendo:
 - **Frontend**: HTML, CSS, JavaScript, Bootstrap
-- **Backend**: PHP, Python (Flask, FastAPI)
+- **Backend**: PHP, Python e C
 - **Banco de Dados**: MySQL, PostgreSQL
   
 <br/>
